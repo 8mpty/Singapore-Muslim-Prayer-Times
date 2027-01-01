@@ -37,4 +37,14 @@ https://data.gov.sg/datasets/d_d441e7242e78efc566024dd5b0d9829c/view
 
 </details>
 
+<details>
+<summary>2027</summary>
+
+```
+Muslim Prayer Timetable 2027 (2027) [Dataset]. data.gov.sg.
+https://data.gov.sg/datasets/d_834d4037a006fcf90d5793012bf67ba9/view
+```
+
+</details>
+
 </p>
